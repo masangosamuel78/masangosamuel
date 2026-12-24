@@ -1,75 +1,51 @@
-# 👋 Hi, I'm Masango Samuel
+# Masango Samuel
 
-💻 Software Engineer and Developer  
-📍 Cameroon  
+**Software Developer | Web Applications | Backend Development**
 
----
+Cameroon · [LinkedIn](https://www.linkedin.com/in/masango-samuel-5b9baa2a2/) · [Email](mailto:contact.samtechs@gmail.com)
 
-## 🚀 About Me
-I build real-world web applications using PHP, JavaScript, and MySQL.
+## About
 
-I enjoy solving problems through software and continuously improving my skills.
+I build software applications that solve practical problems. My interests include web application development, backend services, database-driven systems, and clear, maintainable user experiences.
 
----
+I value readable code, thoughtful problem-solving, secure data handling, and documentation that makes projects easier to understand and maintain.
 
-## 🛠️ Tech Stack
+## Technical Skills
 
-### 💻 Languages
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+- **Languages:** PHP, JavaScript, TypeScript, Python, Java, C
+- **Frontend:** HTML, CSS, Bootstrap, React
+- **Backend:** Django REST Framework, Node.js, Express, PHP
+- **Data:** MySQL, PostgreSQL, Firebase / Firestore
+- **Tools:** Git, GitHub, Visual Studio Code
 
-### 🌐 Web
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+## Selected Projects
 
-### 🗄️ Database
-![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
+### [Mama-Track](https://github.com/masangosamuel78/Mama-Track)
+A web application prototype focused on maternal and child health follow-up workflows. The repository includes a React and TypeScript interface, Firebase integration, an Express server, and an AI-assisted assessment prototype.
 
-### ⚙️ Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+**Status:** Prototype. Not clinically validated or intended for use with real patient records.
 
----
+### [MAMA CARE CAMEROON](https://github.com/masangosamuel78/MAMA-CARE-CAMEROON)
+A project brief for a maternal and child health follow-up system, documenting the problem, proposed workflows, and implementation direction.
 
-## 📊 GitHub Stats
+**Status:** Documentation repository; application source code is not currently included.
 
-![Samuel's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+## Experience
 
----
+- **Junior Software Engineer** — TTSET (2023–2025)
+- **Software Engineering Intern** — PEFSCOM (2022–2023)
 
-## 🔥 GitHub Streak
+## Education
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight)
+**Higher National Diploma (HND), Software Engineering**  
+Higher Institute of Professional Excellence (HIPE) · 2025
 
----
+## Contact
 
-## 📈 Top Languages
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+- **Email:** [contact.samtechs@gmail.com](mailto:contact.samtechs@gmail.com)
+- **LinkedIn:** [Masango Samuel](https://www.linkedin.com/in/masango-samuel-5b9baa2a2/)
+- **GitHub:** [@masangosamuel78](https://github.com/masangosamuel78)
 
 ---
 
-## 📂 Featured Projects
-
-### 🏥 Doctor Appointment Booking System
-- Booking & scheduling system  
-- Admin dashboard  
-
-### 🏦 Bank Management System
-- Account & transaction management  
-
-### 🚍 Transportation System
-- Ticket booking & operations  
-
----
-
-## 📫 Contact Me
-- 📧 Email: masangosamuel78@email.com  
-- 💼 LinkedIn: https://www.linkedin.com/in/masango-samuel-5b9baa2a2?utm_source=share_via&utm_content=profile&utm_medium=member_ios
-
----
-
-⭐ *Open to internships, junior roles, and freelance work*
+Thanks for taking the time to explore my work.
